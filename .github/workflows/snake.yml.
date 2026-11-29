@@ -1,4 +1,4 @@
-# Arquivo: .github/workflows/snake.yml  (no repositório cavallcante2-bjj/LucasCavalcantebjj)
+# Arquivo: .github/workflows/snake.yml  (no repositório LucasCavalcantebjj/LucasCavalcantebjj)
 name: Gerar cobra de contribuições
 
 on:
