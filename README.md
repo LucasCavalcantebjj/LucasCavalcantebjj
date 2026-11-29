@@ -99,6 +99,6 @@ Estudo sobre como a inflação afetou os custos logísticos da hotelaria no Bras
 ## 📫 Contato
 
 <a href="https://www.linkedin.com/in/lucas-cavalcante-silva"><img src="https://img.shields.io/badge/LinkedIn-lucas--cavalcante--silva-70A5FD?style=for-the-badge&labelColor=1a1b27" alt="LinkedIn" /></a>
-<a href="mailto:cavallcante2@gmail.com"><img src="https://img.shields.io/badge/E--mail-cavallcante%40gmail.com-70A5FD?style=for-the-badge&labelColor=1a1b27" alt="E-mail" /></a>
+<a href="mailto:cavallcante2@gmail.com"><img src="https://img.shields.io/badge/E--mail-cavallcante2%40gmail.com-70A5FD?style=for-the-badge&labelColor=1a1b27" alt="E-mail" /></a>
 
 </div>
