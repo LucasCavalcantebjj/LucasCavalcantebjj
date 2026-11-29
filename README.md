@@ -59,18 +59,14 @@ Hoje curso Pós-Graduação em Engenharia de Dados e IA (previsão dez/27) e bus
 
 ### 🥬 Reformulação do fluxo de compras de hortifruti · Amarante
 Redesenho do processo de compras de hortifruti dos resorts da rede, implementado durante o estágio.<br>
-**Stack:** [preencher]<br>
 **Resultado:** tempo do processo caiu de quase 5 dias para aproximadamente 2 dias, com menos retrabalho; o modelo foi replicado nos resorts e virou o padrão da rede.
 
 ### 💰 Redução de custos e acompanhamento orçamentário · Amarante
 Negociação com fornecedores, planejamento de demanda e acompanhamento de orçamento versus realizado para 3 resorts all inclusive e mais de 30 fornecedores nacionais.<br>
-**Stack:** [preencher]<br>
 **Resultado:** aproximadamente R$ 600 mil em economia orçamentária em um ano.
 
 ### 📊 TCC · O impacto da inflação nos custos logísticos do setor hoteleiro
 Estudo sobre como a inflação afetou os custos logísticos da hotelaria no Brasil no contexto pós-pandemia (Graduação em Economia, Estácio).<br>
-**Stack:** [preencher]<br>
-**Resultado:** [preencher]
 
 </div>
 
